@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PressLoom Free PR Tools — Open-Source Newsroom Engineering Edition</title>
+  <meta name="description" content="A standalone, MIT-licensed engineering repository housing all 100 PressLoom browser utilities for press release drafting, AP-style verification, structured data (`NewsArticle`/`FAQPage`), and journalist outreach.">
+  <link rel="canonical" href="https://pressloom.net/tools">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e8ecf8; line-height: 1.5; }
+    a { color: #93c5fd; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .hero { max-width: 1120px; margin: 0 auto; padding: 36px 20px 20px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 12px; color: #2563eb; margin: 0 0 8px; font-weight: 700; }
+    h1 { margin: 0 0 10px; font-size: 2rem; }
+    .lead { color: #cbd5e1; max-width: 820px; margin: 0 0 18px; }
+    #search { width: 100%; max-width: 460px; padding: 10px 14px; border-radius: 10px; border: 1px solid #334155; background: rgba(255,255,255,.06); color: #fff; font-size: 15px; margin-bottom: 12px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { padding: 6px 12px; border-radius: 999px; border: 1px solid #334155; background: rgba(255,255,255,.05); color: #cbd5e1; cursor: pointer; font-size: 13px; }
+    .chip.active { background: #2563eb; border-color: #2563eb; color: #fff; }
+    .grid { max-width: 1120px; margin: 0 auto; padding: 16px 20px 44px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+    .card { background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.1); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+    .card.hidden { display: none; }
+    .badge { align-self: flex-start; font-size: 11px; padding: 3px 8px; border-radius: 999px; background: rgba(255,255,255,.1); color: #93c5fd; }
+    .card h2 { margin: 0; font-size: 1rem; }
+    .card p { margin: 0; font-size: 13px; color: #94a3b8; flex: 1; }
+    .links { font-size: 13px; font-weight: 600; }
+    .foot { max-width: 1120px; margin: 0 auto; padding: 20px; border-top: 1px solid rgba(255,255,255,.1); color: #94a3b8; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">Open-Source Newsroom Engineering Edition &middot; 100 Tools</p>
+    <h1>PressLoom Free PR &amp; Newsroom Toolbox</h1>
+    <p class="lead">A standalone, MIT-licensed engineering repository housing all 100 PressLoom browser utilities for press release drafting, AP-style verification, structured data (`NewsArticle`/`FAQPage`), and journalist outreach. Official hub: <a href="https://pressloom.net/tools" target="_blank" rel="noopener">pressloom.net/tools</a></p>
+    <input id="search" type="search" placeholder="Filter all 100 PR tools (AP style, headline, schema, wire...)" aria-label="Filter tools">
+    <div class="chips">
+      <button type="button" class="chip active" data-cat="all">All (100)</button>
+        <button type="button" class="chip" data-cat="Data &amp; Media Lists">Data &amp; Media Lists</button>
+        <button type="button" class="chip" data-cat="Media Kit &amp; Visuals">Media Kit &amp; Visuals</button>
+        <button type="button" class="chip" data-cat="PR &amp; Media Kit Generators">PR &amp; Media Kit Generators</button>
+        <button type="button" class="chip" data-cat="PR &amp; Media Pitching">PR &amp; Media Pitching</button>
+        <button type="button" class="chip" data-cat="PR Calculators">PR Calculators</button>
+        <button type="button" class="chip" data-cat="PR Intelligence">PR Intelligence</button>
+        <button type="button" class="chip" data-cat="SEO &amp; Schema">SEO &amp; Schema</button>
+        <button type="button" class="chip" data-cat="Text &amp; Copy Utilities">Text &amp; Copy Utilities</button>
+        <button type="button" class="chip" data-cat="Writing &amp; AP Style">Writing &amp; AP Style</button>
+    </div>
+  </header>
+  <main class="grid">
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="press release word counter &amp; wire overage estimator writing &amp; ap style count words, characters, sentences, reading time, and legacy wire 100-word overage blocks instantly in your browser.">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/press-release-word-counter/index.html">1. Press Release Word Counter &amp; Wire Overage Estimator</a></h2>
+      <p>Count words, characters, sentences, reading time, and legacy wire 100-word overage blocks instantly in your browser.</p>
+      <div class="links"><a href="tools/press-release-word-counter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-release-word-counter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="headline character limit checker (google serp &amp; wire) writing &amp; ap style check press release headlines against 60-character google serp, 70-character pitch email, and 110-character wire limits.">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/headline-character-limit-checker/index.html">2. Headline Character Limit Checker (Google SERP &amp; Wire)</a></h2>
+      <p>Check press release headlines against 60-character Google SERP, 70-character pitch email, and 110-character wire limits.</p>
+      <div class="links"><a href="tools/headline-character-limit-checker/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/headline-character-limit-checker" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="social post character limit checker (x, linkedin, threads, bluesky) writing &amp; ap style verify launch announcements against exact x (280), bluesky (300), threads (500), and linkedin (3,000) character caps.">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/social-post-character-splitter/index.html">3. Social Post Character Limit Checker (X, LinkedIn, Threads, Bluesky)</a></h2>
+      <p>Verify launch announcements against exact X (280), Bluesky (300), Threads (500), and LinkedIn (3,000) character caps.</p>
+      <div class="links"><a href="tools/social-post-character-splitter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/social-post-character-splitter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="press release headline analyzer &amp; wire compliance scorer writing &amp; ap style score headlines out of 100 for length, active voice, numeric specificity, and zero promotional hype.">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/press-release-headline-analyzer/index.html">4. Press Release Headline Analyzer &amp; Wire Compliance Scorer</a></h2>
+      <p>Score headlines out of 100 for length, active voice, numeric specificity, and zero promotional hype.</p>
+      <div class="links"><a href="tools/press-release-headline-analyzer/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-release-headline-analyzer" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="ap style title case headline converter writing &amp; ap style convert any press release headline into exact associated press (ap) stylebook title capitalization.">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/title-case-headline-converter/index.html">5. AP Style Title Case Headline Converter</a></h2>
+      <p>Convert any press release headline into exact Associated Press (AP) Stylebook title capitalization.</p>
+      <div class="links"><a href="tools/title-case-headline-converter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/title-case-headline-converter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="press release readability checker (flesch-kincaid grade) writing &amp; ap style calculate flesch reading ease, flesch-kincaid grade level, average sentence length, and complex-word ratio.">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/press-release-readability-checker/index.html">6. Press Release Readability Checker (Flesch-Kincaid Grade)</a></h2>
+      <p>Calculate Flesch Reading Ease, Flesch-Kincaid Grade Level, average sentence length, and complex-word ratio.</p>
+      <div class="links"><a href="tools/press-release-readability-checker/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-release-readability-checker" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="passive voice checker &amp; active-voice ratio grader writing &amp; ap style detect passive verb phrases in press releases and calculate your passive-to-active sentence ratio.">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/passive-voice-ratio-checker/index.html">7. Passive Voice Checker &amp; Active-Voice Ratio Grader</a></h2>
+      <p>Detect passive verb phrases in press releases and calculate your passive-to-active sentence ratio.</p>
+      <div class="links"><a href="tools/passive-voice-ratio-checker/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/passive-voice-ratio-checker" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="press release reading &amp; broadcast time calculator writing &amp; ap style estimate silent journalist skim time (220 wpm) and spoken broadcast reading time (140 wpm).">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/press-release-reading-time-calculator/index.html">8. Press Release Reading &amp; Broadcast Time Calculator</a></h2>
+      <p>Estimate silent journalist skim time (220 WPM) and spoken broadcast reading time (140 WPM).</p>
+      <div class="links"><a href="tools/press-release-reading-time-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-release-reading-time-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="utm press release link builder seo &amp; schema build clean lowercase campaign attribution links for press releases.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/utm-press-release-link-builder/index.html">9. UTM Press Release Link Builder</a></h2>
+      <p>Build clean lowercase campaign attribution links for press releases.</p>
+      <div class="links"><a href="tools/utm-press-release-link-builder/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/utm-press-release-link-builder" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="newsroom title length &amp; pixel optimizer seo &amp; schema check newsroom page titles against 60-character and 580-pixel search display limits.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/newsroom-title-tag-optimizer/index.html">10. Newsroom Title Length &amp; Pixel Optimizer</a></h2>
+      <p>Check newsroom page titles against 60-character and 580-pixel search display limits.</p>
+      <div class="links"><a href="tools/newsroom-title-tag-optimizer/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/newsroom-title-tag-optimizer" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="meta description length checker seo &amp; schema check press release search descriptions against 155-character desktop and 120-character mobile limits.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/meta-description-length-checker/index.html">11. Meta Description Length Checker</a></h2>
+      <p>Check press release search descriptions against 155-character desktop and 120-character mobile limits.</p>
+      <div class="links"><a href="tools/meta-description-length-checker/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/meta-description-length-checker" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="opengraph social preview tag generator seo &amp; schema generate opengraph social preview tags for linkedin, x, and slack.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/opengraph-meta-tag-generator/index.html">12. OpenGraph Social Preview Tag Generator</a></h2>
+      <p>Generate OpenGraph social preview tags for LinkedIn, X, and Slack.</p>
+      <div class="links"><a href="tools/opengraph-meta-tag-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/opengraph-meta-tag-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="newsarticle json-ld schema generator seo &amp; schema build valid newsarticle json-ld structured data for google news and ai search engines.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/newsarticle-schema-generator/index.html">13. NewsArticle JSON-LD Schema Generator</a></h2>
+      <p>Build valid NewsArticle JSON-LD structured data for Google News and AI search engines.</p>
+      <div class="links"><a href="tools/newsarticle-schema-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/newsarticle-schema-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="faqpage json-ld schema generator seo &amp; schema convert question | answer pairs into valid faqpage json-ld for press releases and newsrooms.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/faqpage-schema-generator/index.html">14. FAQPage JSON-LD Schema Generator</a></h2>
+      <p>Convert Question | Answer pairs into valid FAQPage JSON-LD for press releases and newsrooms.</p>
+      <div class="links"><a href="tools/faqpage-schema-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/faqpage-schema-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="json-ld structured data validator &amp; formatter seo &amp; schema validate json-ld syntax, check required structured data fields, and pretty-print cleanly.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/press-release-jsonld-validator/index.html">15. JSON-LD Structured Data Validator &amp; Formatter</a></h2>
+      <p>Validate JSON-LD syntax, check required structured data fields, and pretty-print cleanly.</p>
+      <div class="links"><a href="tools/press-release-jsonld-validator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-release-jsonld-validator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="seo url slug generator for press releases seo &amp; schema turn long press release headlines into clean, lowercase, stop-word-trimmed canonical url slugs.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/press-release-url-slug-generator/index.html">16. SEO URL Slug Generator for Press Releases</a></h2>
+      <p>Turn long press release headlines into clean, lowercase, stop-word-trimmed canonical URL slugs.</p>
+      <div class="links"><a href="tools/press-release-url-slug-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-release-url-slug-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Pitching" data-q="journalist pitch email subject line scorer pr &amp; media pitching score cold journalist email subject lines for length, spam-filter safety, and news clarity.">
+      <span class="badge">PR &amp; Media Pitching</span>
+      <h2><a href="tools/email-subject-line-pitch-scorer/index.html">17. Journalist Pitch Email Subject Line Scorer</a></h2>
+      <p>Score cold journalist email subject lines for length, spam-filter safety, and news clarity.</p>
+      <div class="links"><a href="tools/email-subject-line-pitch-scorer/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/email-subject-line-pitch-scorer" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Pitching" data-q="journalist pitch email generator (under 130 words) pr &amp; media pitching generate concise, beat-personalized media pitch emails built for busy reporters.">
+      <span class="badge">PR &amp; Media Pitching</span>
+      <h2><a href="tools/journalist-pitch-email-generator/index.html">18. Journalist Pitch Email Generator (Under 130 Words)</a></h2>
+      <p>Generate concise, beat-personalized media pitch emails built for busy reporters.</p>
+      <div class="links"><a href="tools/journalist-pitch-email-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/journalist-pitch-email-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="ap style press release checker writing &amp; ap style audit press release drafts for ap style dates, numerals, percentages, times, exclamation marks, and standalone cities.">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/ap-style-press-release-checker/index.html">19. AP Style Press Release Checker</a></h2>
+      <p>Audit press release drafts for AP Style dates, numerals, percentages, times, exclamation marks, and standalone cities.</p>
+      <div class="links"><a href="tools/ap-style-press-release-checker/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/ap-style-press-release-checker" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="ap style dateline formatter (30 standalone cities) writing &amp; ap style format exact ap style press release datelines with automatic standalone-city detection and ap state abbreviations.">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/ap-dateline-formatter/index.html">20. AP Style Dateline Formatter (30 Standalone Cities)</a></h2>
+      <p>Format exact AP Style press release datelines with automatic standalone-city detection and AP state abbreviations.</p>
+      <div class="links"><a href="tools/ap-dateline-formatter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/ap-dateline-formatter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="legacy wire 100-word overage fee estimator pr calculators paste your draft to see exact 100-word overage charges on pr newswire and ereleases vs. $0 overages on pressloom.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/wire-word-overage-estimator/index.html">21. Legacy Wire 100-Word Overage Fee Estimator</a></h2>
+      <p>Paste your draft to see exact 100-word overage charges on PR Newswire and eReleases vs. $0 overages on PressLoom.</p>
+      <div class="links"><a href="tools/wire-word-overage-estimator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/wire-word-overage-estimator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="press release wire rejection risk scanner writing &amp; ap style scan your draft for hype superlatives, free webmail contacts, missing quotes, missing boilerplates, and prohibited claims.">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/wire-rejection-risk-scanner/index.html">22. Press Release Wire Rejection Risk Scanner</a></h2>
+      <p>Scan your draft for hype superlatives, free webmail contacts, missing quotes, missing boilerplates, and prohibited claims.</p>
+      <div class="links"><a href="tools/wire-rejection-risk-scanner/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/wire-rejection-risk-scanner" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="8-point press release pre-publish checklist auditor writing &amp; ap style automatically verify dateline, executive quote, company boilerplate, domain email, https url, and ### end mark.">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/press-release-pre-publish-checklist/index.html">23. 8-Point Press Release Pre-Publish Checklist Auditor</a></h2>
+      <p>Automatically verify dateline, executive quote, company boilerplate, domain email, HTTPS URL, and ### end mark.</p>
+      <div class="links"><a href="tools/press-release-pre-publish-checklist/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-release-pre-publish-checklist" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="press release link attribute &amp; https checker seo &amp; schema audit press release links for compliance attributes and secure https formatting.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/dofollow-nofollow-link-attribute-checker/index.html">24. Press Release Link Attribute &amp; HTTPS Checker</a></h2>
+      <p>Audit press release links for compliance attributes and secure HTTPS formatting.</p>
+      <div class="links"><a href="tools/dofollow-nofollow-link-attribute-checker/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/dofollow-nofollow-link-attribute-checker" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="geo &amp; ai citation readiness scorer seo &amp; schema score how cleanly chatgpt, perplexity, and google ai overviews can extract verifiable facts from your press release.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/geo-ai-citation-readiness-scorer/index.html">25. GEO &amp; AI Citation Readiness Scorer</a></h2>
+      <p>Score how cleanly ChatGPT, Perplexity, and Google AI Overviews can extract verifiable facts from your press release.</p>
+      <div class="links"><a href="tools/geo-ai-citation-readiness-scorer/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/geo-ai-citation-readiness-scorer" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="llms.txt newsroom markdown generator seo &amp; schema generate a clean llms.txt markdown block so ai search crawlers index your canonical newsroom and announcements.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/llms-txt-newsroom-entry-generator/index.html">26. llms.txt Newsroom Markdown Generator</a></h2>
+      <p>Generate a clean llms.txt Markdown block so AI search crawlers index your canonical newsroom and announcements.</p>
+      <div class="links"><a href="tools/llms-txt-newsroom-entry-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/llms-txt-newsroom-entry-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="case converter (ap title case, sentence, upper, lower, kebab) text &amp; copy utilities convert headlines and press copy across 6 case formats simultaneously with one click.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/case-converter-headlines-copy/index.html">27. Case Converter (AP Title Case, Sentence, UPPER, lower, kebab)</a></h2>
+      <p>Convert headlines and press copy across 6 case formats simultaneously with one click.</p>
+      <div class="links"><a href="tools/case-converter-headlines-copy/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/case-converter-headlines-copy" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="press release text diff &amp; version comparison checker text &amp; copy utilities compare draft v1 against draft v2 side-by-side with color-coded line additions and deletions for legal and exec sign-off.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/text-diff-press-release-version-checker/index.html">28. Press Release Text Diff &amp; Version Comparison Checker</a></h2>
+      <p>Compare Draft V1 against Draft V2 side-by-side with color-coded line additions and deletions for legal and exec sign-off.</p>
+      <div class="links"><a href="tools/text-diff-press-release-version-checker/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/text-diff-press-release-version-checker" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="remove line breaks &amp; smart-quote cleaner for wire copy text &amp; copy utilities strip messy pdf/word hard wraps, curly smart quotes, and em-dashes into clean wire-safe plain text.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/remove-line-breaks-smart-quote-cleaner/index.html">29. Remove Line Breaks &amp; Smart-Quote Cleaner for Wire Copy</a></h2>
+      <p>Strip messy PDF/Word hard wraps, curly smart quotes, and em-dashes into clean wire-safe plain text.</p>
+      <div class="links"><a href="tools/remove-line-breaks-smart-quote-cleaner/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/remove-line-breaks-smart-quote-cleaner" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="duplicate line &amp; media list entry remover text &amp; copy utilities remove exact duplicate lines, outlet names, or urls case-insensitively while preserving original order.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/duplicate-line-phrase-remover/index.html">30. Duplicate Line &amp; Media List Entry Remover</a></h2>
+      <p>Remove exact duplicate lines, outlet names, or URLs case-insensitively while preserving original order.</p>
+      <div class="links"><a href="tools/duplicate-line-phrase-remover/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/duplicate-line-phrase-remover" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="keyword density &amp; word frequency checker text &amp; copy utilities analyze top repeated keywords and exact density percentages in press releases and newsroom articles.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/keyword-density-word-frequency-checker/index.html">31. Keyword Density &amp; Word Frequency Checker</a></h2>
+      <p>Analyze top repeated keywords and exact density percentages in press releases and newsroom articles.</p>
+      <div class="links"><a href="tools/keyword-density-word-frequency-checker/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/keyword-density-word-frequency-checker" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="sentence &amp; paragraph counter text &amp; copy utilities count sentences, paragraphs, average words per sentence, and flag overly long sentences for crisp newsroom readability.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/sentence-paragraph-counter/index.html">32. Sentence &amp; Paragraph Counter</a></h2>
+      <p>Count sentences, paragraphs, average words per sentence, and flag overly long sentences for crisp newsroom readability.</p>
+      <div class="links"><a href="tools/sentence-paragraph-counter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/sentence-paragraph-counter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="speaking time &amp; broadcast script calculator text &amp; copy utilities calculate exact speaking duration at slow (110 wpm), broadcast (140 wpm), and fast (170 wpm) delivery speeds.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/speaking-time-broadcast-script-calculator/index.html">33. Speaking Time &amp; Broadcast Script Calculator</a></h2>
+      <p>Calculate exact speaking duration at slow (110 WPM), broadcast (140 WPM), and fast (170 WPM) delivery speeds.</p>
+      <div class="links"><a href="tools/speaking-time-broadcast-script-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/speaking-time-broadcast-script-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="plain text to wire-safe html converter text &amp; copy utilities convert plain-text press releases and bullet lists into clean semantic html without word bloat.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/plain-text-to-html-press-release-converter/index.html">34. Plain Text to Wire-Safe HTML Converter</a></h2>
+      <p>Convert plain-text press releases and bullet lists into clean semantic HTML without Word bloat.</p>
+      <div class="links"><a href="tools/plain-text-to-html-press-release-converter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/plain-text-to-html-press-release-converter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="html to plain text press release cleaner text &amp; copy utilities strip html tags, inline styles, and cms markup to recover clean plain text for wire submissions.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/html-to-plain-text-cleaner/index.html">35. HTML to Plain Text Press Release Cleaner</a></h2>
+      <p>Strip HTML tags, inline styles, and CMS markup to recover clean plain text for wire submissions.</p>
+      <div class="links"><a href="tools/html-to-plain-text-cleaner/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/html-to-plain-text-cleaner" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="markdown to html press release converter text &amp; copy utilities convert markdown headings, bold/italic formatting, bullet lists, and links into clean newsroom html.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/markdown-to-html-press-release-converter/index.html">36. Markdown to HTML Press Release Converter</a></h2>
+      <p>Convert Markdown headings, bold/italic formatting, bullet lists, and links into clean newsroom HTML.</p>
+      <div class="links"><a href="tools/markdown-to-html-press-release-converter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/markdown-to-html-press-release-converter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="html to markdown converter text &amp; copy utilities convert html press releases into clean markdown for notion, github, llms.txt, and internal wikis.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/html-to-markdown-converter/index.html">37. HTML to Markdown Converter</a></h2>
+      <p>Convert HTML press releases into clean Markdown for Notion, GitHub, llms.txt, and internal wikis.</p>
+      <div class="links"><a href="tools/html-to-markdown-converter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/html-to-markdown-converter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="bulk find &amp; replace text tool (multi-rule) text &amp; copy utilities run multiple find =&gt; replace substitutions simultaneously across press releases, boilerplates, or media lists.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/bulk-find-replace-text-tool/index.html">38. Bulk Find &amp; Replace Text Tool (Multi-Rule)</a></h2>
+      <p>Run multiple find =&gt; replace substitutions simultaneously across press releases, boilerplates, or media lists.</p>
+      <div class="links"><a href="tools/bulk-find-replace-text-tool/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/bulk-find-replace-text-tool" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="alphabetical list &amp; media outlet sorter (a-z / z-a) text &amp; copy utilities sort outlet lists, journalist rosters, or press kit directories alphabetically a-z and z-a.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/alphabetical-list-media-list-sorter/index.html">39. Alphabetical List &amp; Media Outlet Sorter (A-Z / Z-A)</a></h2>
+      <p>Sort outlet lists, journalist rosters, or press kit directories alphabetically A-Z and Z-A.</p>
+      <div class="links"><a href="tools/alphabetical-list-media-list-sorter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/alphabetical-list-media-list-sorter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="press release &amp; lorem ipsum placeholder generator text &amp; copy utilities generate realistic ap-style press release mockup copy or classic lorem ipsum blocks for newsroom design.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/lorem-ipsum-press-release-placeholder-generator/index.html">40. Press Release &amp; Lorem Ipsum Placeholder Generator</a></h2>
+      <p>Generate realistic AP-style press release mockup copy or classic Lorem Ipsum blocks for newsroom design.</p>
+      <div class="links"><a href="tools/lorem-ipsum-press-release-placeholder-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/lorem-ipsum-press-release-placeholder-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Text &amp; Copy Utilities" data-q="invisible character &amp; zero-width unicode cleaner text &amp; copy utilities detect and strip hidden zero-width spaces, boms, soft hyphens, and non-breaking spaces before wire upload.">
+      <span class="badge">Text &amp; Copy Utilities</span>
+      <h2><a href="tools/invisible-character-unicode-cleaner/index.html">41. Invisible Character &amp; Zero-Width Unicode Cleaner</a></h2>
+      <p>Detect and strip hidden zero-width spaces, BOMs, soft hyphens, and non-breaking spaces before wire upload.</p>
+      <div class="links"><a href="tools/invisible-character-unicode-cleaner/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/invisible-character-unicode-cleaner" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="free ap-style press release generator pr &amp; media kit generators generate a complete, wire-formatted press release with dateline, highlights, executive quote, boilerplate, and media contact.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/free-press-release-generator/index.html">42. Free AP-Style Press Release Generator</a></h2>
+      <p>Generate a complete, wire-formatted press release with dateline, highlights, executive quote, boilerplate, and media contact.</p>
+      <div class="links"><a href="tools/free-press-release-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/free-press-release-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="company press release boilerplate generator pr &amp; media kit generators create a concise, third-person 50-100 word &quot;about [company]&quot; boilerplate for consistent wire and ai entity indexing.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/company-boilerplate-generator/index.html">43. Company Press Release Boilerplate Generator</a></h2>
+      <p>Create a concise, third-person 50-100 word &quot;About [Company]&quot; boilerplate for consistent wire and AI entity indexing.</p>
+      <div class="links"><a href="tools/company-boilerplate-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/company-boilerplate-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="media advisory generator (who / what / when / where) pr &amp; media kit generators format a crisp journalist media advisory for press conferences, product demos, and live briefings.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/media-advisory-generator/index.html">44. Media Advisory Generator (WHO / WHAT / WHEN / WHERE)</a></h2>
+      <p>Format a crisp journalist media advisory for press conferences, product demos, and live briefings.</p>
+      <div class="links"><a href="tools/media-advisory-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/media-advisory-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="one-page press kit &amp; media fact sheet builder pr &amp; media kit generators build a structured markdown company media fact sheet ready for your website /press page.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/press-kit-media-sheet-builder/index.html">45. One-Page Press Kit &amp; Media Fact Sheet Builder</a></h2>
+      <p>Build a structured Markdown company media fact sheet ready for your website /press page.</p>
+      <div class="links"><a href="tools/press-kit-media-sheet-builder/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-kit-media-sheet-builder" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="ap-attributed executive quote builder pr &amp; media kit generators draft crisp, non-promotional executive quotes formatted with proper ap style attribution.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/executive-quote-builder/index.html">46. AP-Attributed Executive Quote Builder</a></h2>
+      <p>Draft crisp, non-promotional executive quotes formatted with proper AP Style attribution.</p>
+      <div class="links"><a href="tools/executive-quote-builder/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/executive-quote-builder" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="executive bio &amp; spokesperson profile generator pr &amp; media kit generators generate matching 50-word press bios and 100-word speaker bios in third-person newsroom style.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/executive-bio-spokesperson-generator/index.html">47. Executive Bio &amp; Spokesperson Profile Generator</a></h2>
+      <p>Generate matching 50-word press bios and 100-word speaker bios in third-person newsroom style.</p>
+      <div class="links"><a href="tools/executive-bio-spokesperson-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/executive-bio-spokesperson-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="embargo notice &amp; release header generator pr &amp; media kit generators generate wire-compliant for immediate release or strictly embargoed until headers.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/embargo-notice-release-header-generator/index.html">48. Embargo Notice &amp; Release Header Generator</a></h2>
+      <p>Generate wire-compliant FOR IMMEDIATE RELEASE or STRICTLY EMBARGOED UNTIL headers.</p>
+      <div class="links"><a href="tools/embargo-notice-release-header-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/embargo-notice-release-header-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="crisis communications holding statement builder pr &amp; media kit generators draft a calm, factual, non-defensive initial holding statement for urgent media inquiries.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/crisis-holding-statement-builder/index.html">49. Crisis Communications Holding Statement Builder</a></h2>
+      <p>Draft a calm, factual, non-defensive initial holding statement for urgent media inquiries.</p>
+      <div class="links"><a href="tools/crisis-holding-statement-builder/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/crisis-holding-statement-builder" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="pr campaign intake brief generator pr &amp; media kit generators create a structured campaign brief with news hook, audience, proof points, and recommended distribution tier.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/pr-campaign-brief-generator/index.html">50. PR Campaign Intake Brief Generator</a></h2>
+      <p>Create a structured campaign brief with news hook, audience, proof points, and recommended distribution tier.</p>
+      <div class="links"><a href="tools/pr-campaign-brief-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/pr-campaign-brief-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="pr &amp; media contact html email signature generator pr &amp; media kit generators build a clean, journalist-friendly html email signature with direct newsroom and press kit links.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/email-signature-generator-pr-contacts/index.html">51. PR &amp; Media Contact HTML Email Signature Generator</a></h2>
+      <p>Build a clean, journalist-friendly HTML email signature with direct newsroom and press kit links.</p>
+      <div class="links"><a href="tools/email-signature-generator-pr-contacts/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/email-signature-generator-pr-contacts" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="press mention social share &amp; google review link generator pr &amp; media kit generators generate 1-click linkedin, x, email forward, and direct google review urls to amplify published coverage.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/google-review-press-mention-link-generator/index.html">52. Press Mention Social Share &amp; Google Review Link Generator</a></h2>
+      <p>Generate 1-click LinkedIn, X, email forward, and direct Google Review URLs to amplify published coverage.</p>
+      <div class="links"><a href="tools/google-review-press-mention-link-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/google-review-press-mention-link-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="press release headline generator (8 wire-ready variations) pr &amp; media kit generators generate 8 ap-formatted press release headline angles with exact character counts.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/press-release-headline-generator/index.html">53. Press Release Headline Generator (8 Wire-Ready Variations)</a></h2>
+      <p>Generate 8 AP-formatted press release headline angles with exact character counts.</p>
+      <div class="links"><a href="tools/press-release-headline-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-release-headline-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="press release to linkedin post &amp; x thread generator pr &amp; media kit generators turn your press release announcement into a ready-to-publish linkedin post and 3-part x thread.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/social-media-launch-thread-generator/index.html">54. Press Release to LinkedIn Post &amp; X Thread Generator</a></h2>
+      <p>Turn your press release announcement into a ready-to-publish LinkedIn post and 3-part X thread.</p>
+      <div class="links"><a href="tools/social-media-launch-thread-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/social-media-launch-thread-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="partner quote &amp; media photo release form generator pr &amp; media kit generators create a printable quote and photography consent form for customer, partner, and executive press releases.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/media-photo-quote-release-form-generator/index.html">55. Partner Quote &amp; Media Photo Release Form Generator</a></h2>
+      <p>Create a printable quote and photography consent form for customer, partner, and executive press releases.</p>
+      <div class="links"><a href="tools/media-photo-quote-release-form-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/media-photo-quote-release-form-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Kit Generators" data-q="press release to investor &amp; customer email formatter pr &amp; media kit generators reformat press announcements into clean, high-deliverability plain-text emails for customers and investors.">
+      <span class="badge">PR &amp; Media Kit Generators</span>
+      <h2><a href="tools/press-release-email-newsletter-formatter/index.html">56. Press Release to Investor &amp; Customer Email Formatter</a></h2>
+      <p>Reformat press announcements into clean, high-deliverability plain-text emails for customers and investors.</p>
+      <div class="links"><a href="tools/press-release-email-newsletter-formatter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-release-email-newsletter-formatter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="earned media value (emv) calculator pr calculators estimate earned media value from impressions, clicks, benchmark cpm/cpc rates, and distribution spend.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/earned-media-value-emv-calculator/index.html">57. Earned Media Value (EMV) Calculator</a></h2>
+      <p>Estimate Earned Media Value from impressions, clicks, benchmark CPM/CPC rates, and distribution spend.</p>
+      <div class="links"><a href="tools/earned-media-value-emv-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/earned-media-value-emv-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="pr advertising value equivalency (ave) calculator pr calculators calculate conservative advertising value equivalency across live newsroom placements and compare against campaign cost.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/pr-ave-calculator/index.html">58. PR Advertising Value Equivalency (AVE) Calculator</a></h2>
+      <p>Calculate conservative Advertising Value Equivalency across live newsroom placements and compare against campaign cost.</p>
+      <div class="links"><a href="tools/pr-ave-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/pr-ave-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="press release distribution cost calculator (wire comparison) pr calculators compare per-release and annual costs across pressloom, ereleases, business wire, and pr newswire including word overages.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/press-release-distribution-cost-calculator/index.html">59. Press Release Distribution Cost Calculator (Wire Comparison)</a></h2>
+      <p>Compare per-release and annual costs across PressLoom, eReleases, Business Wire, and PR Newswire including word overages.</p>
+      <div class="links"><a href="tools/press-release-distribution-cost-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-release-distribution-cost-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="pr agency retainer vs. pay-per-release calculator pr calculators compare annual pr agency retainer fees against one-time flat-rate pressloom distribution campaigns.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/pr-retainer-vs-pay-per-release-calculator/index.html">60. PR Agency Retainer vs. Pay-Per-Release Calculator</a></h2>
+      <p>Compare annual PR agency retainer fees against one-time flat-rate PressLoom distribution campaigns.</p>
+      <div class="links"><a href="tools/pr-retainer-vs-pay-per-release-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/pr-retainer-vs-pay-per-release-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="pr share of voice (sov) calculator pr calculators measure your brand share of voice percentage across category media mentions against up to three competitors.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/share-of-voice-sov-calculator/index.html">61. PR Share of Voice (SOV) Calculator</a></h2>
+      <p>Measure your brand Share of Voice percentage across category media mentions against up to three competitors.</p>
+      <div class="links"><a href="tools/share-of-voice-sov-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/share-of-voice-sov-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="media reach cpm &amp; cost-per-outlet calculator pr calculators calculate effective cpm and exact cost per live syndicated news outlet for any pr campaign.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/media-reach-cpm-calculator/index.html">62. Media Reach CPM &amp; Cost-Per-Outlet Calculator</a></h2>
+      <p>Calculate effective CPM and exact cost per live syndicated news outlet for any PR campaign.</p>
+      <div class="links"><a href="tools/media-reach-cpm-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/media-reach-cpm-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="pr pitch open rate, reply rate &amp; conversion calculator pr calculators benchmark journalist outreach open rates, reply rates, and earned story conversion percentages.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/pr-pitch-open-reply-rate-calculator/index.html">63. PR Pitch Open Rate, Reply Rate &amp; Conversion Calculator</a></h2>
+      <p>Benchmark journalist outreach open rates, reply rates, and earned story conversion percentages.</p>
+      <div class="links"><a href="tools/pr-pitch-open-reply-rate-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/pr-pitch-open-reply-rate-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="percentage change &amp; ap growth metric calculator pr calculators verify yoy growth percentages, absolute deltas, multiples, and ready-to-paste ap-style phrasing for headlines.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/percentage-change-growth-metric-calculator/index.html">64. Percentage Change &amp; AP Growth Metric Calculator</a></h2>
+      <p>Verify YoY growth percentages, absolute deltas, multiples, and ready-to-paste AP-style phrasing for headlines.</p>
+      <div class="links"><a href="tools/percentage-change-growth-metric-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/percentage-change-growth-metric-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="word count to pages &amp; newspaper column-inch estimator pr calculators convert word count into single-spaced pages, double-spaced pages, and print newspaper column inches.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/word-to-page-column-inch-estimator/index.html">65. Word Count to Pages &amp; Newspaper Column-Inch Estimator</a></h2>
+      <p>Convert word count into single-spaced pages, double-spaced pages, and print newspaper column inches.</p>
+      <div class="links"><a href="tools/word-to-page-column-inch-estimator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/word-to-page-column-inch-estimator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="global press embargo time zone converter pr calculators convert a press release embargo lift time simultaneously across us pt, us et, london, cet, singapore/kl, tokyo, and sydney.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/global-embargo-timezone-converter/index.html">66. Global Press Embargo Time Zone Converter</a></h2>
+      <p>Convert a press release embargo lift time simultaneously across US PT, US ET, London, CET, Singapore/KL, Tokyo, and Sydney.</p>
+      <div class="links"><a href="tools/global-embargo-timezone-converter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/global-embargo-timezone-converter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="pr campaign reverse launch timeline calculator pr calculators generate a reverse t-14 to t+3 pr launch schedule from your target announcement date.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/pr-campaign-launch-timeline-calculator/index.html">67. PR Campaign Reverse Launch Timeline Calculator</a></h2>
+      <p>Generate a reverse T-14 to T+3 PR launch schedule from your target announcement date.</p>
+      <div class="links"><a href="tools/pr-campaign-launch-timeline-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/pr-campaign-launch-timeline-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Calculators" data-q="agency pr reseller markup &amp; gross margin calculator pr calculators calculate per-campaign profit, gross margin percentage, markup, and monthly net for pr and seo agencies.">
+      <span class="badge">PR Calculators</span>
+      <h2><a href="tools/agency-pr-markup-margin-calculator/index.html">68. Agency PR Reseller Markup &amp; Gross Margin Calculator</a></h2>
+      <p>Calculate per-campaign profit, gross margin percentage, markup, and monthly net for PR and SEO agencies.</p>
+      <div class="links"><a href="tools/agency-pr-markup-margin-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/agency-pr-markup-margin-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Media Kit &amp; Visuals" data-q="press photo &amp; executive headshot image resizer media kit &amp; visuals resize press photos and headshots to 1200x630 og, 1200x675 16:9, or 800x800 square locally in your browser.">
+      <span class="badge">Media Kit &amp; Visuals</span>
+      <h2><a href="tools/press-photo-headshot-image-resizer/index.html">69. Press Photo &amp; Executive Headshot Image Resizer</a></h2>
+      <p>Resize press photos and headshots to 1200x630 OG, 1200x675 16:9, or 800x800 square locally in your browser.</p>
+      <div class="links"><a href="tools/press-photo-headshot-image-resizer/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-photo-headshot-image-resizer" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Media Kit &amp; Visuals" data-q="press kit image compressor (under 1mb wire-safe) media kit &amp; visuals compress heavy press photos directly on html5 canvas to meet wire upload size caps with zero server upload.">
+      <span class="badge">Media Kit &amp; Visuals</span>
+      <h2><a href="tools/image-compressor-press-kits/index.html">70. Press Kit Image Compressor (Under 1MB Wire-Safe)</a></h2>
+      <p>Compress heavy press photos directly on HTML5 Canvas to meet wire upload size caps with zero server upload.</p>
+      <div class="links"><a href="tools/image-compressor-press-kits/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/image-compressor-press-kits" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Media Kit &amp; Visuals" data-q="png / jpg to webp converter for fast newsrooms media kit &amp; visuals convert png and jpg press kit graphics into lightweight webp images locally in your browser.">
+      <span class="badge">Media Kit &amp; Visuals</span>
+      <h2><a href="tools/png-jpg-to-webp-converter/index.html">71. PNG / JPG to WebP Converter for Fast Newsrooms</a></h2>
+      <p>Convert PNG and JPG press kit graphics into lightweight WebP images locally in your browser.</p>
+      <div class="links"><a href="tools/png-jpg-to-webp-converter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/png-jpg-to-webp-converter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Media Kit &amp; Visuals" data-q="webp to png / jpg converter for legacy press wires media kit &amp; visuals convert webp images into wire-accepted png or jpg files locally with zero upload.">
+      <span class="badge">Media Kit &amp; Visuals</span>
+      <h2><a href="tools/webp-to-png-jpg-converter/index.html">72. WebP to PNG / JPG Converter for Legacy Press Wires</a></h2>
+      <p>Convert WebP images into wire-accepted PNG or JPG files locally with zero upload.</p>
+      <div class="links"><a href="tools/webp-to-png-jpg-converter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/webp-to-png-jpg-converter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Media Kit &amp; Visuals" data-q="1200x630 opengraph social share card maker media kit &amp; visuals design and download crisp 1200x630 png social preview cards for press releases and newsroom posts.">
+      <span class="badge">Media Kit &amp; Visuals</span>
+      <h2><a href="tools/og-social-share-card-maker/index.html">73. 1200x630 OpenGraph Social Share Card Maker</a></h2>
+      <p>Design and download crisp 1200x630 PNG social preview cards for press releases and newsroom posts.</p>
+      <div class="links"><a href="tools/og-social-share-card-maker/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/og-social-share-card-maker" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Media Kit &amp; Visuals" data-q="image aspect ratio &amp; google discover crop calculator media kit &amp; visuals calculate exact aspect ratios, scaled heights, and google discover 1,200px minimum width compliance.">
+      <span class="badge">Media Kit &amp; Visuals</span>
+      <h2><a href="tools/image-aspect-ratio-crop-calculator/index.html">74. Image Aspect Ratio &amp; Google Discover Crop Calculator</a></h2>
+      <p>Calculate exact aspect ratios, scaled heights, and Google Discover 1,200px minimum width compliance.</p>
+      <div class="links"><a href="tools/image-aspect-ratio-crop-calculator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/image-aspect-ratio-crop-calculator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Media Kit &amp; Visuals" data-q="brand logo color palette &amp; hex extractor media kit &amp; visuals extract dominant hex brand color swatches from any uploaded logo for your media kit style guide.">
+      <span class="badge">Media Kit &amp; Visuals</span>
+      <h2><a href="tools/logo-color-palette-hex-extractor/index.html">75. Brand Logo Color Palette &amp; HEX Extractor</a></h2>
+      <p>Extract dominant HEX brand color swatches from any uploaded logo for your media kit style guide.</p>
+      <div class="links"><a href="tools/logo-color-palette-hex-extractor/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/logo-color-palette-hex-extractor" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Media Kit &amp; Visuals" data-q="newsroom wcag 2.1 color contrast checker media kit &amp; visuals test foreground and background brand colors for wcag aa (4.5:1) and aaa (7.0:1) accessibility compliance.">
+      <span class="badge">Media Kit &amp; Visuals</span>
+      <h2><a href="tools/color-contrast-checker-wcag/index.html">76. Newsroom WCAG 2.1 Color Contrast Checker</a></h2>
+      <p>Test foreground and background brand colors for WCAG AA (4.5:1) and AAA (7.0:1) accessibility compliance.</p>
+      <div class="links"><a href="tools/color-contrast-checker-wcag/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/color-contrast-checker-wcag" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Media Kit &amp; Visuals" data-q="offline qr code generator for press kits &amp; events media kit &amp; visuals generate scannable iso/iec 18004 qr codes as crisp pngs for trade-show handouts and printed media kits.">
+      <span class="badge">Media Kit &amp; Visuals</span>
+      <h2><a href="tools/qr-code-generator-press-releases/index.html">77. Offline QR Code Generator for Press Kits &amp; Events</a></h2>
+      <p>Generate scannable ISO/IEC 18004 QR codes as crisp PNGs for trade-show handouts and printed media kits.</p>
+      <div class="links"><a href="tools/qr-code-generator-press-releases/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/qr-code-generator-press-releases" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Media Kit &amp; Visuals" data-q="newsroom favicon &amp; apple touch icon generator media kit &amp; visuals generate a clean 180x180 png newsroom favicon from your uploaded logo or custom brand monogram.">
+      <span class="badge">Media Kit &amp; Visuals</span>
+      <h2><a href="tools/favicon-newsroom-icon-generator/index.html">78. Newsroom Favicon &amp; Apple Touch Icon Generator</a></h2>
+      <p>Generate a clean 180x180 PNG newsroom favicon from your uploaded logo or custom brand monogram.</p>
+      <div class="links"><a href="tools/favicon-newsroom-icon-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/favicon-newsroom-icon-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="google serp &amp; news snippet live preview seo &amp; schema preview how your press release title, canonical url, and summary appear in google search results.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/google-serp-news-snippet-preview/index.html">79. Google SERP &amp; News Snippet Live Preview</a></h2>
+      <p>Preview how your press release title, canonical URL, and summary appear in Google Search results.</p>
+      <div class="links"><a href="tools/google-serp-news-snippet-preview/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/google-serp-news-snippet-preview" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="newsroom crawler &amp; ai search policy generator seo &amp; schema generate clean crawl directives for search engines and ai citation crawlers.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/robots-txt-generator-newsrooms-ai/index.html">80. Newsroom Crawler &amp; AI Search Policy Generator</a></h2>
+      <p>Generate clean crawl directives for search engines and AI citation crawlers.</p>
+      <div class="links"><a href="tools/robots-txt-generator-newsrooms-ai/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/robots-txt-generator-newsrooms-ai" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="google news xml sitemap generator seo &amp; schema build valid google news feed xml for recently published newsroom announcements.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/xml-google-news-sitemap-generator/index.html">81. Google News XML Sitemap Generator</a></h2>
+      <p>Build valid Google News feed XML for recently published newsroom announcements.</p>
+      <div class="links"><a href="tools/xml-google-news-sitemap-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/xml-google-news-sitemap-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="complete seo head &amp; social card tag builder seo &amp; schema generate all 13 essential seo, canonical, opengraph, and x card head tags in one click.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/meta-tag-twitter-card-generator/index.html">82. Complete SEO Head &amp; Social Card Tag Builder</a></h2>
+      <p>Generate all 13 essential SEO, canonical, OpenGraph, and X Card head tags in one click.</p>
+      <div class="links"><a href="tools/meta-tag-twitter-card-generator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/meta-tag-twitter-card-generator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="url encoder &amp; decoder for pr links seo &amp; schema safely encode and decode web links, query parameters, and special characters.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/url-encoder-decoder/index.html">83. URL Encoder &amp; Decoder for PR Links</a></h2>
+      <p>Safely encode and decode web links, query parameters, and special characters.</p>
+      <div class="links"><a href="tools/url-encoder-decoder/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/url-encoder-decoder" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="url tracking parameter stripper &amp; link cleaner seo &amp; schema bulk-clean press coverage links by stripping campaign query parameters and tracking tokens.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/url-parser-tracking-parameter-stripper/index.html">84. URL Tracking Parameter Stripper &amp; Link Cleaner</a></h2>
+      <p>Bulk-clean press coverage links by stripping campaign query parameters and tracking tokens.</p>
+      <div class="links"><a href="tools/url-parser-tracking-parameter-stripper/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/url-parser-tracking-parameter-stripper" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Data &amp; Media Lists" data-q="bulk url &amp; journalist email extractor data &amp; media lists extract and deduplicate all urls and email addresses from raw notes or coverage reports.">
+      <span class="badge">Data &amp; Media Lists</span>
+      <h2><a href="tools/bulk-url-email-extractor/index.html">85. Bulk URL &amp; Journalist Email Extractor</a></h2>
+      <p>Extract and deduplicate all URLs and email addresses from raw notes or coverage reports.</p>
+      <div class="links"><a href="tools/bulk-url-email-extractor/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/bulk-url-email-extractor" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Data &amp; Media Lists" data-q="csv to json media list converter data &amp; media lists convert journalist spreadsheets and outlet csv rosters into structured json arrays locally.">
+      <span class="badge">Data &amp; Media Lists</span>
+      <h2><a href="tools/csv-to-json-media-list-converter/index.html">86. CSV to JSON Media List Converter</a></h2>
+      <p>Convert journalist spreadsheets and outlet CSV rosters into structured JSON arrays locally.</p>
+      <div class="links"><a href="tools/csv-to-json-media-list-converter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/csv-to-json-media-list-converter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Data &amp; Media Lists" data-q="json formatter, validator &amp; minifier data &amp; media lists validate json syntax, pretty-print nested objects, and check minified byte size instantly.">
+      <span class="badge">Data &amp; Media Lists</span>
+      <h2><a href="tools/json-formatter-validator/index.html">87. JSON Formatter, Validator &amp; Minifier</a></h2>
+      <p>Validate JSON syntax, pretty-print nested objects, and check minified byte size instantly.</p>
+      <div class="links"><a href="tools/json-formatter-validator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/json-formatter-validator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Data &amp; Media Lists" data-q="csv media list cleaner &amp; email deduplicator data &amp; media lists trim whitespace, lowercase emails, and deduplicate journalist csv lists before pitching.">
+      <span class="badge">Data &amp; Media Lists</span>
+      <h2><a href="tools/csv-media-list-cleaner-deduplicator/index.html">88. CSV Media List Cleaner &amp; Email Deduplicator</a></h2>
+      <p>Trim whitespace, lowercase emails, and deduplicate journalist CSV lists before pitching.</p>
+      <div class="links"><a href="tools/csv-media-list-cleaner-deduplicator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/csv-media-list-cleaner-deduplicator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="301 redirect rule generator (apache &amp; nginx) seo &amp; schema generate exact apache and nginx 301 redirect rules when migrating newsroom urls.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/redirect-rule-generator-htaccess-nginx/index.html">89. 301 Redirect Rule Generator (Apache &amp; Nginx)</a></h2>
+      <p>Generate exact Apache and Nginx 301 redirect rules when migrating newsroom URLs.</p>
+      <div class="links"><a href="tools/redirect-rule-generator-htaccess-nginx/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/redirect-rule-generator-htaccess-nginx" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="hreflang tag generator for multilingual press releases seo &amp; schema build reciprocal hreflang alternate link tags for international and multi-region press releases.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/hreflang-tag-generator-multilingual-pr/index.html">90. Hreflang Tag Generator for Multilingual Press Releases</a></h2>
+      <p>Build reciprocal hreflang alternate link tags for international and multi-region press releases.</p>
+      <div class="links"><a href="tools/hreflang-tag-generator-multilingual-pr/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/hreflang-tag-generator-multilingual-pr" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Data &amp; Media Lists" data-q="html table to csv &amp; markdown converter data &amp; media lists extract clean csv and markdown tables from html press releases, earnings tables, or coverage portals.">
+      <span class="badge">Data &amp; Media Lists</span>
+      <h2><a href="tools/html-table-to-csv-markdown-converter/index.html">91. HTML Table to CSV &amp; Markdown Converter</a></h2>
+      <p>Extract clean CSV and Markdown tables from HTML press releases, earnings tables, or coverage portals.</p>
+      <div class="links"><a href="tools/html-table-to-csv-markdown-converter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/html-table-to-csv-markdown-converter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR &amp; Media Pitching" data-q="journalist email pattern permutator pr &amp; media pitching generate the 8 most common newsroom email address patterns for a reporter name and publication domain.">
+      <span class="badge">PR &amp; Media Pitching</span>
+      <h2><a href="tools/journalist-email-pattern-permutator/index.html">92. Journalist Email Pattern Permutator</a></h2>
+      <p>Generate the 8 most common newsroom email address patterns for a reporter name and publication domain.</p>
+      <div class="links"><a href="tools/journalist-email-pattern-permutator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/journalist-email-pattern-permutator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Intelligence" data-q="100+ news outlet wire &amp; syndication policy lookup pr intelligence search and filter 100 major news outlets, financial portals, and broadcast affiliates by syndication policy and editorial guidance.">
+      <span class="badge">PR Intelligence</span>
+      <h2><a href="tools/news-outlet-wire-policy-lookup/index.html">93. 100+ News Outlet Wire &amp; Syndication Policy Lookup</a></h2>
+      <p>Search and filter 100 major news outlets, financial portals, and broadcast affiliates by syndication policy and editorial guidance.</p>
+      <div class="links"><a href="tools/news-outlet-wire-policy-lookup/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/news-outlet-wire-policy-lookup" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Intelligence" data-q="press release wire circuit pricing comparison tool pr intelligence compare per-release and annual costs across 7 major wire circuits including word-count overages.">
+      <span class="badge">PR Intelligence</span>
+      <h2><a href="tools/wire-circuit-pricing-comparison-tool/index.html">94. Press Release Wire Circuit Pricing Comparison Tool</a></h2>
+      <p>Compare per-release and annual costs across 7 major wire circuits including word-count overages.</p>
+      <div class="links"><a href="tools/wire-circuit-pricing-comparison-tool/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/wire-circuit-pricing-comparison-tool" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Intelligence" data-q="best day &amp; time to send a press release recommender pr intelligence get industry-specific optimal day and off-the-hour send windows to maximize journalist open rates.">
+      <span class="badge">PR Intelligence</span>
+      <h2><a href="tools/best-day-time-send-press-release-recommender/index.html">95. Best Day &amp; Time to Send a Press Release Recommender</a></h2>
+      <p>Get industry-specific optimal day and off-the-hour send windows to maximize journalist open rates.</p>
+      <div class="links"><a href="tools/best-day-time-send-press-release-recommender/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/best-day-time-send-press-release-recommender" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Intelligence" data-q="press release newsworthiness grader (a-d score) pr intelligence grade your announcement angle out of 100 before paying for wire distribution.">
+      <span class="badge">PR Intelligence</span>
+      <h2><a href="tools/press-release-newsworthiness-grader/index.html">96. Press Release Newsworthiness Grader (A-D Score)</a></h2>
+      <p>Grade your announcement angle out of 100 before paying for wire distribution.</p>
+      <div class="links"><a href="tools/press-release-newsworthiness-grader/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-release-newsworthiness-grader" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="Writing &amp; AP Style" data-q="ap style quick lookup tool (dates, numbers, titles, states) writing &amp; ap style search core associated press (ap) stylebook rules for press releases including dates, numerals, times, percentages, and titles.">
+      <span class="badge">Writing &amp; AP Style</span>
+      <h2><a href="tools/ap-style-quick-lookup-tool/index.html">97. AP Style Quick Lookup Tool (Dates, Numbers, Titles, States)</a></h2>
+      <p>Search core Associated Press (AP) Stylebook rules for press releases including dates, numerals, times, percentages, and titles.</p>
+      <div class="links"><a href="tools/ap-style-quick-lookup-tool/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/ap-style-quick-lookup-tool" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="SEO &amp; Schema" data-q="press release link density &amp; anchor hygiene grader seo &amp; schema audit link density, https compliance, and anchor text quality to prevent wire desk link rejections.">
+      <span class="badge">SEO &amp; Schema</span>
+      <h2><a href="tools/press-release-link-anchor-hygiene-grader/index.html">98. Press Release Link Density &amp; Anchor Hygiene Grader</a></h2>
+      <p>Audit link density, HTTPS compliance, and anchor text quality to prevent wire desk link rejections.</p>
+      <div class="links"><a href="tools/press-release-link-anchor-hygiene-grader/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-release-link-anchor-hygiene-grader" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Intelligence" data-q="ai answer engine citation simulator (chatgpt &amp; perplexity) pr intelligence preview the exact lead summary, numeric facts, and executive quote that ai answer engines extract from your release.">
+      <span class="badge">PR Intelligence</span>
+      <h2><a href="tools/ai-answer-engine-citation-simulator/index.html">99. AI Answer Engine Citation Simulator (ChatGPT &amp; Perplexity)</a></h2>
+      <p>Preview the exact lead summary, numeric facts, and executive quote that AI answer engines extract from your release.</p>
+      <div class="links"><a href="tools/ai-answer-engine-citation-simulator/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/ai-answer-engine-citation-simulator" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+    <article class="card" data-cat="PR Intelligence" data-q="press coverage report formatter (urls to client table) pr intelligence turn raw live placement urls into a clean, client-ready markdown coverage table with domain count.">
+      <span class="badge">PR Intelligence</span>
+      <h2><a href="tools/press-coverage-report-formatter/index.html">100. Press Coverage Report Formatter (URLs to Client Table)</a></h2>
+      <p>Turn raw live placement URLs into a clean, client-ready Markdown coverage table with domain count.</p>
+      <div class="links"><a href="tools/press-coverage-report-formatter/index.html">Run Locally</a> &middot; <a href="https://pressloom.net/tools/press-coverage-report-formatter" target="_blank" rel="noopener">Official on PressLoom &rarr;</a></div>
+    </article>
+  </main>
+  <footer class="foot">
+    <p>MIT Licensed &middot; Official PressLoom Hub: <a href="https://pressloom.net/tools" target="_blank" rel="noopener">https://pressloom.net/tools</a></p>
+  </footer>
+  <script>
+    const q = document.getElementById('search');
+    const cards = Array.from(document.querySelectorAll('.card'));
+    const chips = Array.from(document.querySelectorAll('.chip'));
+    let active = 'all';
+    function run() {
+      const s = (q.value || '').trim().toLowerCase();
+      for (const c of cards) {
+        c.classList.toggle('hidden', !((active === 'all' || c.dataset.cat === active) && (!s || c.dataset.q.includes(s))));
+      }
+    }
+    q.addEventListener('input', run);
+    for (const ch of chips) ch.addEventListener('click', () => { active = ch.dataset.cat; chips.forEach(x => x.classList.toggle('active', x === ch)); run(); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "pressloom/free-tools",
+  "type": "library",
+  "license": "MIT",
+  "description": "Open-source press release, AP-style, newsroom SEO, and journalist outreach browser utilities from PressLoom.",
+  "homepage": "https://pressloom.net/tools",
+  "keywords": [
+    "press-release",
+    "pr",
+    "ap-style",
+    "newsroom",
+    "seo",
+    "schema",
+    "pressloom"
+  ],
+  "support": {
+    "source": "https://github.com/Maissour3/pressloom-free-tools"
+  }
+}

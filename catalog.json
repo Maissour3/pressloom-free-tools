@@ -1,0 +1,902 @@
+[
+  {
+    "slug": "press-release-word-counter",
+    "title": "Press Release Word Counter & Wire Overage Estimator",
+    "category": "Writing & AP Style",
+    "mode": "text",
+    "target": "350-650 words",
+    "description": "Count words, characters, sentences, reading time, and legacy wire 100-word overage blocks instantly in your browser.",
+    "official_url": "https://pressloom.net/tools/press-release-word-counter"
+  },
+  {
+    "slug": "headline-character-limit-checker",
+    "title": "Headline Character Limit Checker (Google SERP & Wire)",
+    "category": "Writing & AP Style",
+    "mode": "text",
+    "target": "60-110 chars",
+    "description": "Check press release headlines against 60-character Google SERP, 70-character pitch email, and 110-character wire limits.",
+    "official_url": "https://pressloom.net/tools/headline-character-limit-checker"
+  },
+  {
+    "slug": "social-post-character-splitter",
+    "title": "Social Post Character Limit Checker (X, LinkedIn, Threads, Bluesky)",
+    "category": "Writing & AP Style",
+    "mode": "text",
+    "target": "280-3,000 chars",
+    "description": "Verify launch announcements against exact X (280), Bluesky (300), Threads (500), and LinkedIn (3,000) character caps.",
+    "official_url": "https://pressloom.net/tools/social-post-character-splitter"
+  },
+  {
+    "slug": "press-release-headline-analyzer",
+    "title": "Press Release Headline Analyzer & Wire Compliance Scorer",
+    "category": "Writing & AP Style",
+    "mode": "text",
+    "target": "85+/100 score",
+    "description": "Score headlines out of 100 for length, active voice, numeric specificity, and zero promotional hype.",
+    "official_url": "https://pressloom.net/tools/press-release-headline-analyzer"
+  },
+  {
+    "slug": "title-case-headline-converter",
+    "title": "AP Style Title Case Headline Converter",
+    "category": "Writing & AP Style",
+    "mode": "text",
+    "target": "AP Stylebook",
+    "description": "Convert any press release headline into exact Associated Press (AP) Stylebook title capitalization.",
+    "official_url": "https://pressloom.net/tools/title-case-headline-converter"
+  },
+  {
+    "slug": "press-release-readability-checker",
+    "title": "Press Release Readability Checker (Flesch-Kincaid Grade)",
+    "category": "Writing & AP Style",
+    "mode": "text",
+    "target": "Grade 8-11",
+    "description": "Calculate Flesch Reading Ease, Flesch-Kincaid Grade Level, average sentence length, and complex-word ratio.",
+    "official_url": "https://pressloom.net/tools/press-release-readability-checker"
+  },
+  {
+    "slug": "passive-voice-ratio-checker",
+    "title": "Passive Voice Checker & Active-Voice Ratio Grader",
+    "category": "Writing & AP Style",
+    "mode": "text",
+    "target": "<10% passive",
+    "description": "Detect passive verb phrases in press releases and calculate your passive-to-active sentence ratio.",
+    "official_url": "https://pressloom.net/tools/passive-voice-ratio-checker"
+  },
+  {
+    "slug": "press-release-reading-time-calculator",
+    "title": "Press Release Reading & Broadcast Time Calculator",
+    "category": "Writing & AP Style",
+    "mode": "text",
+    "target": "Under 2 min read",
+    "description": "Estimate silent journalist skim time (220 WPM) and spoken broadcast reading time (140 WPM).",
+    "official_url": "https://pressloom.net/tools/press-release-reading-time-calculator"
+  },
+  {
+    "slug": "utm-press-release-link-builder",
+    "title": "UTM Press Release Link Builder",
+    "category": "SEO & Schema",
+    "mode": "form",
+    "target": "Clean GA4 UTM",
+    "description": "Build clean lowercase campaign attribution links for press releases.",
+    "official_url": "https://pressloom.net/tools/utm-press-release-link-builder"
+  },
+  {
+    "slug": "newsroom-title-tag-optimizer",
+    "title": "Newsroom Title Length & Pixel Optimizer",
+    "category": "SEO & Schema",
+    "mode": "text",
+    "target": "50-60 chars",
+    "description": "Check newsroom page titles against 60-character and 580-pixel search display limits.",
+    "official_url": "https://pressloom.net/tools/newsroom-title-tag-optimizer"
+  },
+  {
+    "slug": "meta-description-length-checker",
+    "title": "Meta Description Length Checker",
+    "category": "SEO & Schema",
+    "mode": "text",
+    "target": "120-155 chars",
+    "description": "Check press release search descriptions against 155-character desktop and 120-character mobile limits.",
+    "official_url": "https://pressloom.net/tools/meta-description-length-checker"
+  },
+  {
+    "slug": "opengraph-meta-tag-generator",
+    "title": "OpenGraph Social Preview Tag Generator",
+    "category": "SEO & Schema",
+    "mode": "form",
+    "target": "6 OG Tags",
+    "description": "Generate OpenGraph social preview tags for LinkedIn, X, and Slack.",
+    "official_url": "https://pressloom.net/tools/opengraph-meta-tag-generator"
+  },
+  {
+    "slug": "newsarticle-schema-generator",
+    "title": "NewsArticle JSON-LD Schema Generator",
+    "category": "SEO & Schema",
+    "mode": "form",
+    "target": "Valid JSON-LD",
+    "description": "Build valid NewsArticle JSON-LD structured data for Google News and AI search engines.",
+    "official_url": "https://pressloom.net/tools/newsarticle-schema-generator"
+  },
+  {
+    "slug": "faqpage-schema-generator",
+    "title": "FAQPage JSON-LD Schema Generator",
+    "category": "SEO & Schema",
+    "mode": "text",
+    "target": "Valid FAQPage",
+    "description": "Convert Question | Answer pairs into valid FAQPage JSON-LD for press releases and newsrooms.",
+    "official_url": "https://pressloom.net/tools/faqpage-schema-generator"
+  },
+  {
+    "slug": "press-release-jsonld-validator",
+    "title": "JSON-LD Structured Data Validator & Formatter",
+    "category": "SEO & Schema",
+    "mode": "text",
+    "target": "Zero JSON errors",
+    "description": "Validate JSON-LD syntax, check required structured data fields, and pretty-print cleanly.",
+    "official_url": "https://pressloom.net/tools/press-release-jsonld-validator"
+  },
+  {
+    "slug": "press-release-url-slug-generator",
+    "title": "SEO URL Slug Generator for Press Releases",
+    "category": "SEO & Schema",
+    "mode": "text",
+    "target": "Clean URL slug",
+    "description": "Turn long press release headlines into clean, lowercase, stop-word-trimmed canonical URL slugs.",
+    "official_url": "https://pressloom.net/tools/press-release-url-slug-generator"
+  },
+  {
+    "slug": "email-subject-line-pitch-scorer",
+    "title": "Journalist Pitch Email Subject Line Scorer",
+    "category": "PR & Media Pitching",
+    "mode": "text",
+    "target": "30-65 chars",
+    "description": "Score cold journalist email subject lines for length, spam-filter safety, and news clarity.",
+    "official_url": "https://pressloom.net/tools/email-subject-line-pitch-scorer"
+  },
+  {
+    "slug": "journalist-pitch-email-generator",
+    "title": "Journalist Pitch Email Generator (Under 130 Words)",
+    "category": "PR & Media Pitching",
+    "mode": "form",
+    "target": "<130 words",
+    "description": "Generate concise, beat-personalized media pitch emails built for busy reporters.",
+    "official_url": "https://pressloom.net/tools/journalist-pitch-email-generator"
+  },
+  {
+    "slug": "ap-style-press-release-checker",
+    "title": "AP Style Press Release Checker",
+    "category": "Writing & AP Style",
+    "mode": "text",
+    "target": "AP Compliant",
+    "description": "Audit press release drafts for AP Style dates, numerals, percentages, times, exclamation marks, and standalone cities.",
+    "official_url": "https://pressloom.net/tools/ap-style-press-release-checker"
+  },
+  {
+    "slug": "ap-dateline-formatter",
+    "title": "AP Style Dateline Formatter (30 Standalone Cities)",
+    "category": "Writing & AP Style",
+    "mode": "form",
+    "target": "Exact AP Dateline",
+    "description": "Format exact AP Style press release datelines with automatic standalone-city detection and AP state abbreviations.",
+    "official_url": "https://pressloom.net/tools/ap-dateline-formatter"
+  },
+  {
+    "slug": "wire-word-overage-estimator",
+    "title": "Legacy Wire 100-Word Overage Fee Estimator",
+    "category": "PR Calculators",
+    "mode": "text",
+    "target": "$0 on PressLoom",
+    "description": "Paste your draft to see exact 100-word overage charges on PR Newswire and eReleases vs. $0 overages on PressLoom.",
+    "official_url": "https://pressloom.net/tools/wire-word-overage-estimator"
+  },
+  {
+    "slug": "wire-rejection-risk-scanner",
+    "title": "Press Release Wire Rejection Risk Scanner",
+    "category": "Writing & AP Style",
+    "mode": "text",
+    "target": "Low Rejection Risk",
+    "description": "Scan your draft for hype superlatives, free webmail contacts, missing quotes, missing boilerplates, and prohibited claims.",
+    "official_url": "https://pressloom.net/tools/wire-rejection-risk-scanner"
+  },
+  {
+    "slug": "press-release-pre-publish-checklist",
+    "title": "8-Point Press Release Pre-Publish Checklist Auditor",
+    "category": "Writing & AP Style",
+    "mode": "text",
+    "target": "8/8 Checks Passed",
+    "description": "Automatically verify dateline, executive quote, company boilerplate, domain email, HTTPS URL, and ### end mark.",
+    "official_url": "https://pressloom.net/tools/press-release-pre-publish-checklist"
+  },
+  {
+    "slug": "dofollow-nofollow-link-attribute-checker",
+    "title": "Press Release Link Attribute & HTTPS Checker",
+    "category": "SEO & Schema",
+    "mode": "text",
+    "target": "HTTPS + Compliant rel",
+    "description": "Audit press release links for compliance attributes and secure HTTPS formatting.",
+    "official_url": "https://pressloom.net/tools/dofollow-nofollow-link-attribute-checker"
+  },
+  {
+    "slug": "geo-ai-citation-readiness-scorer",
+    "title": "GEO & AI Citation Readiness Scorer",
+    "category": "SEO & Schema",
+    "mode": "text",
+    "target": "80+/100 GEO Score",
+    "description": "Score how cleanly ChatGPT, Perplexity, and Google AI Overviews can extract verifiable facts from your press release.",
+    "official_url": "https://pressloom.net/tools/geo-ai-citation-readiness-scorer"
+  },
+  {
+    "slug": "llms-txt-newsroom-entry-generator",
+    "title": "llms.txt Newsroom Markdown Generator",
+    "category": "SEO & Schema",
+    "mode": "form",
+    "target": "Valid llms.txt",
+    "description": "Generate a clean llms.txt Markdown block so AI search crawlers index your canonical newsroom and announcements.",
+    "official_url": "https://pressloom.net/tools/llms-txt-newsroom-entry-generator"
+  },
+  {
+    "slug": "case-converter-headlines-copy",
+    "title": "Case Converter (AP Title Case, Sentence, UPPER, lower, kebab)",
+    "category": "Text & Copy Utilities",
+    "mode": "text",
+    "target": "6 Case Formats",
+    "description": "Convert headlines and press copy across 6 case formats simultaneously with one click.",
+    "official_url": "https://pressloom.net/tools/case-converter-headlines-copy"
+  },
+  {
+    "slug": "text-diff-press-release-version-checker",
+    "title": "Press Release Text Diff & Version Comparison Checker",
+    "category": "Text & Copy Utilities",
+    "mode": "dual",
+    "target": "Line-by-Line Diff",
+    "description": "Compare Draft V1 against Draft V2 side-by-side with color-coded line additions and deletions for legal and exec sign-off.",
+    "official_url": "https://pressloom.net/tools/text-diff-press-release-version-checker"
+  },
+  {
+    "slug": "remove-line-breaks-smart-quote-cleaner",
+    "title": "Remove Line Breaks & Smart-Quote Cleaner for Wire Copy",
+    "category": "Text & Copy Utilities",
+    "mode": "text",
+    "target": "Clean ASCII Text",
+    "description": "Strip messy PDF/Word hard wraps, curly smart quotes, and em-dashes into clean wire-safe plain text.",
+    "official_url": "https://pressloom.net/tools/remove-line-breaks-smart-quote-cleaner"
+  },
+  {
+    "slug": "duplicate-line-phrase-remover",
+    "title": "Duplicate Line & Media List Entry Remover",
+    "category": "Text & Copy Utilities",
+    "mode": "text",
+    "target": "100% Deduplicated",
+    "description": "Remove exact duplicate lines, outlet names, or URLs case-insensitively while preserving original order.",
+    "official_url": "https://pressloom.net/tools/duplicate-line-phrase-remover"
+  },
+  {
+    "slug": "keyword-density-word-frequency-checker",
+    "title": "Keyword Density & Word Frequency Checker",
+    "category": "Text & Copy Utilities",
+    "mode": "text",
+    "target": "<4.5% top density",
+    "description": "Analyze top repeated keywords and exact density percentages in press releases and newsroom articles.",
+    "official_url": "https://pressloom.net/tools/keyword-density-word-frequency-checker"
+  },
+  {
+    "slug": "sentence-paragraph-counter",
+    "title": "Sentence & Paragraph Counter",
+    "category": "Text & Copy Utilities",
+    "mode": "text",
+    "target": "15-22w avg sentence",
+    "description": "Count sentences, paragraphs, average words per sentence, and flag overly long sentences for crisp newsroom readability.",
+    "official_url": "https://pressloom.net/tools/sentence-paragraph-counter"
+  },
+  {
+    "slug": "speaking-time-broadcast-script-calculator",
+    "title": "Speaking Time & Broadcast Script Calculator",
+    "category": "Text & Copy Utilities",
+    "mode": "text",
+    "target": "140 WPM Broadcast",
+    "description": "Calculate exact speaking duration at slow (110 WPM), broadcast (140 WPM), and fast (170 WPM) delivery speeds.",
+    "official_url": "https://pressloom.net/tools/speaking-time-broadcast-script-calculator"
+  },
+  {
+    "slug": "plain-text-to-html-press-release-converter",
+    "title": "Plain Text to Wire-Safe HTML Converter",
+    "category": "Text & Copy Utilities",
+    "mode": "text",
+    "target": "Clean Semantic HTML",
+    "description": "Convert plain-text press releases and bullet lists into clean semantic HTML without Word bloat.",
+    "official_url": "https://pressloom.net/tools/plain-text-to-html-press-release-converter"
+  },
+  {
+    "slug": "html-to-plain-text-cleaner",
+    "title": "HTML to Plain Text Press Release Cleaner",
+    "category": "Text & Copy Utilities",
+    "mode": "text",
+    "target": "Zero HTML Bloat",
+    "description": "Strip HTML tags, inline styles, and CMS markup to recover clean plain text for wire submissions.",
+    "official_url": "https://pressloom.net/tools/html-to-plain-text-cleaner"
+  },
+  {
+    "slug": "markdown-to-html-press-release-converter",
+    "title": "Markdown to HTML Press Release Converter",
+    "category": "Text & Copy Utilities",
+    "mode": "text",
+    "target": "Clean HTML Output",
+    "description": "Convert Markdown headings, bold/italic formatting, bullet lists, and links into clean newsroom HTML.",
+    "official_url": "https://pressloom.net/tools/markdown-to-html-press-release-converter"
+  },
+  {
+    "slug": "html-to-markdown-converter",
+    "title": "HTML to Markdown Converter",
+    "category": "Text & Copy Utilities",
+    "mode": "text",
+    "target": "Clean Markdown",
+    "description": "Convert HTML press releases into clean Markdown for Notion, GitHub, llms.txt, and internal wikis.",
+    "official_url": "https://pressloom.net/tools/html-to-markdown-converter"
+  },
+  {
+    "slug": "bulk-find-replace-text-tool",
+    "title": "Bulk Find & Replace Text Tool (Multi-Rule)",
+    "category": "Text & Copy Utilities",
+    "mode": "dual",
+    "target": "Multi-Rule Replace",
+    "description": "Run multiple find => replace substitutions simultaneously across press releases, boilerplates, or media lists.",
+    "official_url": "https://pressloom.net/tools/bulk-find-replace-text-tool"
+  },
+  {
+    "slug": "alphabetical-list-media-list-sorter",
+    "title": "Alphabetical List & Media Outlet Sorter (A-Z / Z-A)",
+    "category": "Text & Copy Utilities",
+    "mode": "text",
+    "target": "Instant A-Z / Z-A",
+    "description": "Sort outlet lists, journalist rosters, or press kit directories alphabetically A-Z and Z-A.",
+    "official_url": "https://pressloom.net/tools/alphabetical-list-media-list-sorter"
+  },
+  {
+    "slug": "lorem-ipsum-press-release-placeholder-generator",
+    "title": "Press Release & Lorem Ipsum Placeholder Generator",
+    "category": "Text & Copy Utilities",
+    "mode": "form",
+    "target": "Instant Mockup Copy",
+    "description": "Generate realistic AP-style press release mockup copy or classic Lorem Ipsum blocks for newsroom design.",
+    "official_url": "https://pressloom.net/tools/lorem-ipsum-press-release-placeholder-generator"
+  },
+  {
+    "slug": "invisible-character-unicode-cleaner",
+    "title": "Invisible Character & Zero-Width Unicode Cleaner",
+    "category": "Text & Copy Utilities",
+    "mode": "text",
+    "target": "Zero Hidden Chars",
+    "description": "Detect and strip hidden zero-width spaces, BOMs, soft hyphens, and non-breaking spaces before wire upload.",
+    "official_url": "https://pressloom.net/tools/invisible-character-unicode-cleaner"
+  },
+  {
+    "slug": "free-press-release-generator",
+    "title": "Free AP-Style Press Release Generator",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "Complete AP Draft",
+    "description": "Generate a complete, wire-formatted press release with dateline, highlights, executive quote, boilerplate, and media contact.",
+    "official_url": "https://pressloom.net/tools/free-press-release-generator"
+  },
+  {
+    "slug": "company-boilerplate-generator",
+    "title": "Company Press Release Boilerplate Generator",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "50-100w Boilerplate",
+    "description": "Create a concise, third-person 50-100 word \"About [Company]\" boilerplate for consistent wire and AI entity indexing.",
+    "official_url": "https://pressloom.net/tools/company-boilerplate-generator"
+  },
+  {
+    "slug": "media-advisory-generator",
+    "title": "Media Advisory Generator (WHO / WHAT / WHEN / WHERE)",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "Standard Advisory",
+    "description": "Format a crisp journalist media advisory for press conferences, product demos, and live briefings.",
+    "official_url": "https://pressloom.net/tools/media-advisory-generator"
+  },
+  {
+    "slug": "press-kit-media-sheet-builder",
+    "title": "One-Page Press Kit & Media Fact Sheet Builder",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "6-Section Fact Sheet",
+    "description": "Build a structured Markdown company media fact sheet ready for your website /press page.",
+    "official_url": "https://pressloom.net/tools/press-kit-media-sheet-builder"
+  },
+  {
+    "slug": "executive-quote-builder",
+    "title": "AP-Attributed Executive Quote Builder",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "AP-Attributed Quote",
+    "description": "Draft crisp, non-promotional executive quotes formatted with proper AP Style attribution.",
+    "official_url": "https://pressloom.net/tools/executive-quote-builder"
+  },
+  {
+    "slug": "executive-bio-spokesperson-generator",
+    "title": "Executive Bio & Spokesperson Profile Generator",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "50w + 100w Bios",
+    "description": "Generate matching 50-word press bios and 100-word speaker bios in third-person newsroom style.",
+    "official_url": "https://pressloom.net/tools/executive-bio-spokesperson-generator"
+  },
+  {
+    "slug": "embargo-notice-release-header-generator",
+    "title": "Embargo Notice & Release Header Generator",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "Wire-Safe Header",
+    "description": "Generate wire-compliant FOR IMMEDIATE RELEASE or STRICTLY EMBARGOED UNTIL headers.",
+    "official_url": "https://pressloom.net/tools/embargo-notice-release-header-generator"
+  },
+  {
+    "slug": "crisis-holding-statement-builder",
+    "title": "Crisis Communications Holding Statement Builder",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "Factual Holding Note",
+    "description": "Draft a calm, factual, non-defensive initial holding statement for urgent media inquiries.",
+    "official_url": "https://pressloom.net/tools/crisis-holding-statement-builder"
+  },
+  {
+    "slug": "pr-campaign-brief-generator",
+    "title": "PR Campaign Intake Brief Generator",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "Ready Campaign Brief",
+    "description": "Create a structured campaign brief with news hook, audience, proof points, and recommended distribution tier.",
+    "official_url": "https://pressloom.net/tools/pr-campaign-brief-generator"
+  },
+  {
+    "slug": "email-signature-generator-pr-contacts",
+    "title": "PR & Media Contact HTML Email Signature Generator",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "Gmail/Outlook HTML",
+    "description": "Build a clean, journalist-friendly HTML email signature with direct newsroom and press kit links.",
+    "official_url": "https://pressloom.net/tools/email-signature-generator-pr-contacts"
+  },
+  {
+    "slug": "google-review-press-mention-link-generator",
+    "title": "Press Mention Social Share & Google Review Link Generator",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "4 Direct Share Links",
+    "description": "Generate 1-click LinkedIn, X, email forward, and direct Google Review URLs to amplify published coverage.",
+    "official_url": "https://pressloom.net/tools/google-review-press-mention-link-generator"
+  },
+  {
+    "slug": "press-release-headline-generator",
+    "title": "Press Release Headline Generator (8 Wire-Ready Variations)",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "8 AP Headlines",
+    "description": "Generate 8 AP-formatted press release headline angles with exact character counts.",
+    "official_url": "https://pressloom.net/tools/press-release-headline-generator"
+  },
+  {
+    "slug": "social-media-launch-thread-generator",
+    "title": "Press Release to LinkedIn Post & X Thread Generator",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "LinkedIn + 3-Part X",
+    "description": "Turn your press release announcement into a ready-to-publish LinkedIn post and 3-part X thread.",
+    "official_url": "https://pressloom.net/tools/social-media-launch-thread-generator"
+  },
+  {
+    "slug": "media-photo-quote-release-form-generator",
+    "title": "Partner Quote & Media Photo Release Form Generator",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "Printable Consent",
+    "description": "Create a printable quote and photography consent form for customer, partner, and executive press releases.",
+    "official_url": "https://pressloom.net/tools/media-photo-quote-release-form-generator"
+  },
+  {
+    "slug": "press-release-email-newsletter-formatter",
+    "title": "Press Release to Investor & Customer Email Formatter",
+    "category": "PR & Media Kit Generators",
+    "mode": "form",
+    "target": "Clean Email Copy",
+    "description": "Reformat press announcements into clean, high-deliverability plain-text emails for customers and investors.",
+    "official_url": "https://pressloom.net/tools/press-release-email-newsletter-formatter"
+  },
+  {
+    "slug": "earned-media-value-emv-calculator",
+    "title": "Earned Media Value (EMV) Calculator",
+    "category": "PR Calculators",
+    "mode": "form",
+    "target": "Instant EMV ROI",
+    "description": "Estimate Earned Media Value from impressions, clicks, benchmark CPM/CPC rates, and distribution spend.",
+    "official_url": "https://pressloom.net/tools/earned-media-value-emv-calculator"
+  },
+  {
+    "slug": "pr-ave-calculator",
+    "title": "PR Advertising Value Equivalency (AVE) Calculator",
+    "category": "PR Calculators",
+    "mode": "form",
+    "target": "1x Conservative AVE",
+    "description": "Calculate conservative Advertising Value Equivalency across live newsroom placements and compare against campaign cost.",
+    "official_url": "https://pressloom.net/tools/pr-ave-calculator"
+  },
+  {
+    "slug": "press-release-distribution-cost-calculator",
+    "title": "Press Release Distribution Cost Calculator (Wire Comparison)",
+    "category": "PR Calculators",
+    "mode": "form",
+    "target": "Annual Cost Savings",
+    "description": "Compare per-release and annual costs across PressLoom, eReleases, Business Wire, and PR Newswire including word overages.",
+    "official_url": "https://pressloom.net/tools/press-release-distribution-cost-calculator"
+  },
+  {
+    "slug": "pr-retainer-vs-pay-per-release-calculator",
+    "title": "PR Agency Retainer vs. Pay-Per-Release Calculator",
+    "category": "PR Calculators",
+    "mode": "form",
+    "target": "Net Annual Savings",
+    "description": "Compare annual PR agency retainer fees against one-time flat-rate PressLoom distribution campaigns.",
+    "official_url": "https://pressloom.net/tools/pr-retainer-vs-pay-per-release-calculator"
+  },
+  {
+    "slug": "share-of-voice-sov-calculator",
+    "title": "PR Share of Voice (SOV) Calculator",
+    "category": "PR Calculators",
+    "mode": "form",
+    "target": "Exact Category SOV%",
+    "description": "Measure your brand Share of Voice percentage across category media mentions against up to three competitors.",
+    "official_url": "https://pressloom.net/tools/share-of-voice-sov-calculator"
+  },
+  {
+    "slug": "media-reach-cpm-calculator",
+    "title": "Media Reach CPM & Cost-Per-Outlet Calculator",
+    "category": "PR Calculators",
+    "mode": "form",
+    "target": "CPM + Cost/Outlet",
+    "description": "Calculate effective CPM and exact cost per live syndicated news outlet for any PR campaign.",
+    "official_url": "https://pressloom.net/tools/media-reach-cpm-calculator"
+  },
+  {
+    "slug": "pr-pitch-open-reply-rate-calculator",
+    "title": "PR Pitch Open Rate, Reply Rate & Conversion Calculator",
+    "category": "PR Calculators",
+    "mode": "form",
+    "target": "Outreach Funnel %",
+    "description": "Benchmark journalist outreach open rates, reply rates, and earned story conversion percentages.",
+    "official_url": "https://pressloom.net/tools/pr-pitch-open-reply-rate-calculator"
+  },
+  {
+    "slug": "percentage-change-growth-metric-calculator",
+    "title": "Percentage Change & AP Growth Metric Calculator",
+    "category": "PR Calculators",
+    "mode": "form",
+    "target": "Verified AP Math",
+    "description": "Verify YoY growth percentages, absolute deltas, multiples, and ready-to-paste AP-style phrasing for headlines.",
+    "official_url": "https://pressloom.net/tools/percentage-change-growth-metric-calculator"
+  },
+  {
+    "slug": "word-to-page-column-inch-estimator",
+    "title": "Word Count to Pages & Newspaper Column-Inch Estimator",
+    "category": "PR Calculators",
+    "mode": "form",
+    "target": "Pages + Col Inches",
+    "description": "Convert word count into single-spaced pages, double-spaced pages, and print newspaper column inches.",
+    "official_url": "https://pressloom.net/tools/word-to-page-column-inch-estimator"
+  },
+  {
+    "slug": "global-embargo-timezone-converter",
+    "title": "Global Press Embargo Time Zone Converter",
+    "category": "PR Calculators",
+    "mode": "form",
+    "target": "7 Global Zones",
+    "description": "Convert a press release embargo lift time simultaneously across US PT, US ET, London, CET, Singapore/KL, Tokyo, and Sydney.",
+    "official_url": "https://pressloom.net/tools/global-embargo-timezone-converter"
+  },
+  {
+    "slug": "pr-campaign-launch-timeline-calculator",
+    "title": "PR Campaign Reverse Launch Timeline Calculator",
+    "category": "PR Calculators",
+    "mode": "form",
+    "target": "T-14 to T+3 Plan",
+    "description": "Generate a reverse T-14 to T+3 PR launch schedule from your target announcement date.",
+    "official_url": "https://pressloom.net/tools/pr-campaign-launch-timeline-calculator"
+  },
+  {
+    "slug": "agency-pr-markup-margin-calculator",
+    "title": "Agency PR Reseller Markup & Gross Margin Calculator",
+    "category": "PR Calculators",
+    "mode": "form",
+    "target": "Exact Agency Margin",
+    "description": "Calculate per-campaign profit, gross margin percentage, markup, and monthly net for PR and SEO agencies.",
+    "official_url": "https://pressloom.net/tools/agency-pr-markup-margin-calculator"
+  },
+  {
+    "slug": "press-photo-headshot-image-resizer",
+    "title": "Press Photo & Executive Headshot Image Resizer",
+    "category": "Media Kit & Visuals",
+    "mode": "media",
+    "target": "100% Local Canvas",
+    "description": "Resize press photos and headshots to 1200x630 OG, 1200x675 16:9, or 800x800 square locally in your browser.",
+    "official_url": "https://pressloom.net/tools/press-photo-headshot-image-resizer"
+  },
+  {
+    "slug": "image-compressor-press-kits",
+    "title": "Press Kit Image Compressor (Under 1MB Wire-Safe)",
+    "category": "Media Kit & Visuals",
+    "mode": "media",
+    "target": "Instant Compression",
+    "description": "Compress heavy press photos directly on HTML5 Canvas to meet wire upload size caps with zero server upload.",
+    "official_url": "https://pressloom.net/tools/image-compressor-press-kits"
+  },
+  {
+    "slug": "png-jpg-to-webp-converter",
+    "title": "PNG / JPG to WebP Converter for Fast Newsrooms",
+    "category": "Media Kit & Visuals",
+    "mode": "media",
+    "target": "Local WebP Export",
+    "description": "Convert PNG and JPG press kit graphics into lightweight WebP images locally in your browser.",
+    "official_url": "https://pressloom.net/tools/png-jpg-to-webp-converter"
+  },
+  {
+    "slug": "webp-to-png-jpg-converter",
+    "title": "WebP to PNG / JPG Converter for Legacy Press Wires",
+    "category": "Media Kit & Visuals",
+    "mode": "media",
+    "target": "Wire-Safe PNG/JPG",
+    "description": "Convert WebP images into wire-accepted PNG or JPG files locally with zero upload.",
+    "official_url": "https://pressloom.net/tools/webp-to-png-jpg-converter"
+  },
+  {
+    "slug": "og-social-share-card-maker",
+    "title": "1200x630 OpenGraph Social Share Card Maker",
+    "category": "Media Kit & Visuals",
+    "mode": "media",
+    "target": "1200x630 PNG",
+    "description": "Design and download crisp 1200x630 PNG social preview cards for press releases and newsroom posts.",
+    "official_url": "https://pressloom.net/tools/og-social-share-card-maker"
+  },
+  {
+    "slug": "image-aspect-ratio-crop-calculator",
+    "title": "Image Aspect Ratio & Google Discover Crop Calculator",
+    "category": "Media Kit & Visuals",
+    "mode": "form",
+    "target": "Exact Crop Math",
+    "description": "Calculate exact aspect ratios, scaled heights, and Google Discover 1,200px minimum width compliance.",
+    "official_url": "https://pressloom.net/tools/image-aspect-ratio-crop-calculator"
+  },
+  {
+    "slug": "logo-color-palette-hex-extractor",
+    "title": "Brand Logo Color Palette & HEX Extractor",
+    "category": "Media Kit & Visuals",
+    "mode": "media",
+    "target": "Instant HEX Codes",
+    "description": "Extract dominant HEX brand color swatches from any uploaded logo for your media kit style guide.",
+    "official_url": "https://pressloom.net/tools/logo-color-palette-hex-extractor"
+  },
+  {
+    "slug": "color-contrast-checker-wcag",
+    "title": "Newsroom WCAG 2.1 Color Contrast Checker",
+    "category": "Media Kit & Visuals",
+    "mode": "form",
+    "target": "WCAG AA / AAA",
+    "description": "Test foreground and background brand colors for WCAG AA (4.5:1) and AAA (7.0:1) accessibility compliance.",
+    "official_url": "https://pressloom.net/tools/color-contrast-checker-wcag"
+  },
+  {
+    "slug": "qr-code-generator-press-releases",
+    "title": "Offline QR Code Generator for Press Kits & Events",
+    "category": "Media Kit & Visuals",
+    "mode": "media",
+    "target": "Offline ISO QR PNG",
+    "description": "Generate scannable ISO/IEC 18004 QR codes as crisp PNGs for trade-show handouts and printed media kits.",
+    "official_url": "https://pressloom.net/tools/qr-code-generator-press-releases"
+  },
+  {
+    "slug": "favicon-newsroom-icon-generator",
+    "title": "Newsroom Favicon & Apple Touch Icon Generator",
+    "category": "Media Kit & Visuals",
+    "mode": "media",
+    "target": "180x180 PNG Icon",
+    "description": "Generate a clean 180x180 PNG newsroom favicon from your uploaded logo or custom brand monogram.",
+    "official_url": "https://pressloom.net/tools/favicon-newsroom-icon-generator"
+  },
+  {
+    "slug": "google-serp-news-snippet-preview",
+    "title": "Google SERP & News Snippet Live Preview",
+    "category": "SEO & Schema",
+    "mode": "form",
+    "target": "Live SERP Card",
+    "description": "Preview how your press release title, canonical URL, and summary appear in Google Search results.",
+    "official_url": "https://pressloom.net/tools/google-serp-news-snippet-preview"
+  },
+  {
+    "slug": "robots-txt-generator-newsrooms-ai",
+    "title": "Newsroom Crawler & AI Search Policy Generator",
+    "category": "SEO & Schema",
+    "mode": "form",
+    "target": "AI-Ready Policy",
+    "description": "Generate clean crawl directives for search engines and AI citation crawlers.",
+    "official_url": "https://pressloom.net/tools/robots-txt-generator-newsrooms-ai"
+  },
+  {
+    "slug": "xml-google-news-sitemap-generator",
+    "title": "Google News XML Sitemap Generator",
+    "category": "SEO & Schema",
+    "mode": "form",
+    "target": "Valid News XML",
+    "description": "Build valid Google News feed XML for recently published newsroom announcements.",
+    "official_url": "https://pressloom.net/tools/xml-google-news-sitemap-generator"
+  },
+  {
+    "slug": "meta-tag-twitter-card-generator",
+    "title": "Complete SEO Head & Social Card Tag Builder",
+    "category": "SEO & Schema",
+    "mode": "form",
+    "target": "13 Head Tags",
+    "description": "Generate all 13 essential SEO, canonical, OpenGraph, and X Card head tags in one click.",
+    "official_url": "https://pressloom.net/tools/meta-tag-twitter-card-generator"
+  },
+  {
+    "slug": "url-encoder-decoder",
+    "title": "URL Encoder & Decoder for PR Links",
+    "category": "SEO & Schema",
+    "mode": "text",
+    "target": "RFC-3986 Safe",
+    "description": "Safely encode and decode web links, query parameters, and special characters.",
+    "official_url": "https://pressloom.net/tools/url-encoder-decoder"
+  },
+  {
+    "slug": "url-parser-tracking-parameter-stripper",
+    "title": "URL Tracking Parameter Stripper & Link Cleaner",
+    "category": "SEO & Schema",
+    "mode": "text",
+    "target": "Clean Canonical URLs",
+    "description": "Bulk-clean press coverage links by stripping campaign query parameters and tracking tokens.",
+    "official_url": "https://pressloom.net/tools/url-parser-tracking-parameter-stripper"
+  },
+  {
+    "slug": "bulk-url-email-extractor",
+    "title": "Bulk URL & Journalist Email Extractor",
+    "category": "Data & Media Lists",
+    "mode": "text",
+    "target": "Deduplicated Extract",
+    "description": "Extract and deduplicate all URLs and email addresses from raw notes or coverage reports.",
+    "official_url": "https://pressloom.net/tools/bulk-url-email-extractor"
+  },
+  {
+    "slug": "csv-to-json-media-list-converter",
+    "title": "CSV to JSON Media List Converter",
+    "category": "Data & Media Lists",
+    "mode": "text",
+    "target": "RFC-4180 CSV->JSON",
+    "description": "Convert journalist spreadsheets and outlet CSV rosters into structured JSON arrays locally.",
+    "official_url": "https://pressloom.net/tools/csv-to-json-media-list-converter"
+  },
+  {
+    "slug": "json-formatter-validator",
+    "title": "JSON Formatter, Validator & Minifier",
+    "category": "Data & Media Lists",
+    "mode": "text",
+    "target": "Valid Pretty JSON",
+    "description": "Validate JSON syntax, pretty-print nested objects, and check minified byte size instantly.",
+    "official_url": "https://pressloom.net/tools/json-formatter-validator"
+  },
+  {
+    "slug": "csv-media-list-cleaner-deduplicator",
+    "title": "CSV Media List Cleaner & Email Deduplicator",
+    "category": "Data & Media Lists",
+    "mode": "text",
+    "target": "Deduplicated CSV",
+    "description": "Trim whitespace, lowercase emails, and deduplicate journalist CSV lists before pitching.",
+    "official_url": "https://pressloom.net/tools/csv-media-list-cleaner-deduplicator"
+  },
+  {
+    "slug": "redirect-rule-generator-htaccess-nginx",
+    "title": "301 Redirect Rule Generator (Apache & Nginx)",
+    "category": "SEO & Schema",
+    "mode": "text",
+    "target": "Apache + Nginx 301",
+    "description": "Generate exact Apache and Nginx 301 redirect rules when migrating newsroom URLs.",
+    "official_url": "https://pressloom.net/tools/redirect-rule-generator-htaccess-nginx"
+  },
+  {
+    "slug": "hreflang-tag-generator-multilingual-pr",
+    "title": "Hreflang Tag Generator for Multilingual Press Releases",
+    "category": "SEO & Schema",
+    "mode": "text",
+    "target": "Valid Hreflang Tags",
+    "description": "Build reciprocal hreflang alternate link tags for international and multi-region press releases.",
+    "official_url": "https://pressloom.net/tools/hreflang-tag-generator-multilingual-pr"
+  },
+  {
+    "slug": "html-table-to-csv-markdown-converter",
+    "title": "HTML Table to CSV & Markdown Converter",
+    "category": "Data & Media Lists",
+    "mode": "text",
+    "target": "CSV + Markdown",
+    "description": "Extract clean CSV and Markdown tables from HTML press releases, earnings tables, or coverage portals.",
+    "official_url": "https://pressloom.net/tools/html-table-to-csv-markdown-converter"
+  },
+  {
+    "slug": "journalist-email-pattern-permutator",
+    "title": "Journalist Email Pattern Permutator",
+    "category": "PR & Media Pitching",
+    "mode": "form",
+    "target": "8 Standard Patterns",
+    "description": "Generate the 8 most common newsroom email address patterns for a reporter name and publication domain.",
+    "official_url": "https://pressloom.net/tools/journalist-email-pattern-permutator"
+  },
+  {
+    "slug": "news-outlet-wire-policy-lookup",
+    "title": "100+ News Outlet Wire & Syndication Policy Lookup",
+    "category": "PR Intelligence",
+    "mode": "directory",
+    "target": "100 Indexed Outlets",
+    "description": "Search and filter 100 major news outlets, financial portals, and broadcast affiliates by syndication policy and editorial guidance.",
+    "official_url": "https://pressloom.net/tools/news-outlet-wire-policy-lookup"
+  },
+  {
+    "slug": "wire-circuit-pricing-comparison-tool",
+    "title": "Press Release Wire Circuit Pricing Comparison Tool",
+    "category": "PR Intelligence",
+    "mode": "form",
+    "target": "7 Circuits Compared",
+    "description": "Compare per-release and annual costs across 7 major wire circuits including word-count overages.",
+    "official_url": "https://pressloom.net/tools/wire-circuit-pricing-comparison-tool"
+  },
+  {
+    "slug": "best-day-time-send-press-release-recommender",
+    "title": "Best Day & Time to Send a Press Release Recommender",
+    "category": "PR Intelligence",
+    "mode": "form",
+    "target": "Peak Open Window",
+    "description": "Get industry-specific optimal day and off-the-hour send windows to maximize journalist open rates.",
+    "official_url": "https://pressloom.net/tools/best-day-time-send-press-release-recommender"
+  },
+  {
+    "slug": "press-release-newsworthiness-grader",
+    "title": "Press Release Newsworthiness Grader (A-D Score)",
+    "category": "PR Intelligence",
+    "mode": "form",
+    "target": "Grade A-D Audit",
+    "description": "Grade your announcement angle out of 100 before paying for wire distribution.",
+    "official_url": "https://pressloom.net/tools/press-release-newsworthiness-grader"
+  },
+  {
+    "slug": "ap-style-quick-lookup-tool",
+    "title": "AP Style Quick Lookup Tool (Dates, Numbers, Titles, States)",
+    "category": "Writing & AP Style",
+    "mode": "text",
+    "target": "10 Core AP Rules",
+    "description": "Search core Associated Press (AP) Stylebook rules for press releases including dates, numerals, times, percentages, and titles.",
+    "official_url": "https://pressloom.net/tools/ap-style-quick-lookup-tool"
+  },
+  {
+    "slug": "press-release-link-anchor-hygiene-grader",
+    "title": "Press Release Link Density & Anchor Hygiene Grader",
+    "category": "SEO & Schema",
+    "mode": "text",
+    "target": "1-3 Clean HTTPS Links",
+    "description": "Audit link density, HTTPS compliance, and anchor text quality to prevent wire desk link rejections.",
+    "official_url": "https://pressloom.net/tools/press-release-link-anchor-hygiene-grader"
+  },
+  {
+    "slug": "ai-answer-engine-citation-simulator",
+    "title": "AI Answer Engine Citation Simulator (ChatGPT & Perplexity)",
+    "category": "PR Intelligence",
+    "mode": "text",
+    "target": "AI Extract Preview",
+    "description": "Preview the exact lead summary, numeric facts, and executive quote that AI answer engines extract from your release.",
+    "official_url": "https://pressloom.net/tools/ai-answer-engine-citation-simulator"
+  },
+  {
+    "slug": "press-coverage-report-formatter",
+    "title": "Press Coverage Report Formatter (URLs to Client Table)",
+    "category": "PR Intelligence",
+    "mode": "text",
+    "target": "Client-Ready Table",
+    "description": "Turn raw live placement URLs into a clean, client-ready Markdown coverage table with domain count.",
+    "official_url": "https://pressloom.net/tools/press-coverage-report-formatter"
+  }
+]
